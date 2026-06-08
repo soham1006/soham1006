@@ -104,7 +104,7 @@ Passionate about building scalable web applications and integrating AI technolog
 
 🌐 <a href="https://portfolio-soham-mewada.netlify.app/">Portfolio</a> <br/><br/>
 
-📄 <a href="https://drive.google.com/file/d/1XGMuayWVQ-TzSSqdmEomjZCMwPlLRTlg/view?usp=drive_link">Resume</a>
+📄 <a href="https://drive.google.com/file/d/1qm-Uu3MAR7fBTGboM5LD9lWaflPFw-La/view?usp=sharing">Resume</a>
 
 </p>
 
