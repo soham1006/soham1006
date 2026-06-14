@@ -9,7 +9,7 @@ Building scalable web applications, solving algorithmic problems, and integratin
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=00BFFF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;AI+Integration+Enthusiast;CodeChef+4★+Programmer;1000%2B+DSA+Problems+Solved;MERN+Stack+Developer" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=00BFFF&center=true&vCenter=true&width=850&lines=Full-Stack+Developer;Competitive+Programmer;AI+Integration+Enthusiast" />
 </p>
 
 ---
@@ -25,8 +25,6 @@ Building scalable web applications, solving algorithmic problems, and integratin
 🤖 Building AI-powered applications using **Gemini, LangChain, RAG, and ChromaDB**
 
 🏆 Team Lead at **EY Techathon 6.0** (Top 2.5%)
-
-🌱 Exploring scalable backend systems, AI workflows, and system design
 
 ---
 
@@ -46,23 +44,29 @@ Tech Stack: MERN + AI
 ## 🌐 Connect With Me
 
 <p align="center">
+  <a href="mailto:soaham1006@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="45" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  
+  <a href="https://linkedin.com/in/soham-mewada">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
 
-<a href="https://linkedin.com/in/soham-mewada">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-</a>
+  <a href="https://github.com/soham1006">
+    <img src="https://skillicons.dev/icons?i=github" height="45" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
 
-<a href="https://github.com/soham1006">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
-</a>
+  <a href="https://leetcode.com/u/soham_mewada/">
+    <img src="https://assets.leetcode.com/static_assets/public/icons/favicon-32x32.png" height="40" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
 
-<a href="https://leetcode.com/u/soham_mewada/">
-<img src="https://assets.leetcode.com/static_assets/public/icons/favicon-32x32.png" height="40"/>
-</a>
-
-<a href="https://www.codechef.com/users/soham_mewada">
-<img src="https://cdn.codechef.com/images/cc-logo.svg" height="40"/>
-</a>
-
+  <a href="https://www.codechef.com/users/soham_mewada">
+    <img src="https://cdn.codechef.com/images/cc-logo.svg" height="40" />
+  </a>
 </p>
 
 ---
