@@ -1,31 +1,49 @@
 <h1 align="center">Hi 👋, I'm Soham Mewada</h1>
 
 <h3 align="center">
-Full-Stack Developer • AI Integration Enthusiast
+Full-Stack Developer • Competitive Programmer • AI Integration Enthusiast
 </h3>
 
 <p align="center">
-Passionate about building scalable web applications and integrating AI technologies.
+Building scalable web applications, solving algorithmic problems, and integrating AI into real-world products.
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=00BFFF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;AI+Integration+Enthusiast;MERN+Stack+Developer;DSA+Learner" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=00BFFF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;AI+Integration+Enthusiast;CodeChef+4★+Programmer;1000%2B+DSA+Problems+Solved;MERN+Stack+Developer" />
 </p>
 
 ---
 
-<h2 align="center">🚀 About Me</h2>
+## 🚀 About Me
 
-<p align="center">
-🔭 Building AI-powered Full-Stack Applications <br/>
-🌱 Learning Next.js, OpenAI API, LangChain, and RAG <br/>
-💻 Solving DSA problems using C++ <br/>
-⚡ Interested in Backend Development and AI Integration
-</p>
+🎓 B.Tech in Electronics & Communication Engineering at **IIIT Bhopal**
 
-<br/>
+💻 Solved **1000+ DSA Problems** across LeetCode, CodeChef, and GeeksforGeeks
 
-<h2 align="center">🌐 Connect With Me</h2>
+⭐ **CodeChef 4★ Programmer (1816 Max Rating)**
+
+🤖 Building AI-powered applications using **Gemini, LangChain, RAG, and ChromaDB**
+
+🏆 Team Lead at **EY Techathon 6.0** (Top 2.5%)
+
+🌱 Exploring scalable backend systems, AI workflows, and system design
+
+---
+
+## 📈 Quick Highlights
+
+```yaml
+Institute: IIIT Bhopal
+CodeChef Rating: 1816 (4★)
+LeetCode Rating: 1696
+DSA Problems Solved: 1000+
+Experience: Web Development Intern @ NullClass
+Tech Stack: MERN + AI
+```
+
+---
+
+## 🌐 Connect With Me
 
 <p align="center">
 
@@ -33,78 +51,112 @@ Passionate about building scalable web applications and integrating AI technolog
 <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
 </a>
 
-<a href="https://instagram.com/soham.mewada1505">
-<img src="https://skillicons.dev/icons?i=instagram" height="45"/>
-</a>
-
 <a href="https://github.com/soham1006">
 <img src="https://skillicons.dev/icons?i=github" height="45"/>
 </a>
 
-<a href="https://leetcode.com/soham_mewada">
+<a href="https://leetcode.com/u/soham_mewada/">
 <img src="https://assets.leetcode.com/static_assets/public/icons/favicon-32x32.png" height="40"/>
+</a>
+
+<a href="https://www.codechef.com/users/soham_mewada">
+<img src="https://cdn.codechef.com/images/cc-logo.svg" height="40"/>
 </a>
 
 </p>
 
-<br/>
+---
 
-<h2 align="center">💻 Tech Stack</h2>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,nodejs,express,mongodb,tailwind,docker,git,github,postman,vscode" />
-</p>
-
-<br/>
-
-<h2 align="center">📊 GitHub Stats</h2>
+## 🛠️ Tech Stack
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=soham1006&show_icons=true&theme=tokyonight&hide_border=true" height="180em"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham1006&layout=compact&theme=tokyonight&hide_border=true" height="180em"/>
-
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,nodejs,express,mongodb,mysql" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=soham1006&theme=tokyonight&hide_border=true"/>
+<img src="https://skillicons.dev/icons?i=tailwind,docker,git,github,postman,nginx,vercel,netlify" />
 </p>
 
-<br/>
+### AI & LLM
 
-<h2 align="center">🏆 Coding Profiles</h2>
+* Gemini API
+* LangChain
+* Retrieval-Augmented Generation (RAG)
+* ChromaDB
+* Prompt Engineering
+
+---
+
+## 💼 Experience
+
+### Web Development Intern — NullClass Edtech Pvt. Ltd.
+
+* Improved UI responsiveness by 20% through reusable component architecture
+* Reduced API failure rates by 30% using structured error handling
+* Worked in sprint-based development environments using Git and Pull Requests
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 ResolveAI — AI Ticket Assistant
+
+* AI-powered ticket management platform
+* Gemini-powered ticket classification and analysis
+* Event-driven workflows using Inngest
+* Intelligent routing and automated notifications
+
+### 🏨 Production Hotel & Restaurant Platform
+
+* Full-stack platform serving 50+ users
+* OTP authentication and role-based access control
+* Leaflet.js integration for location-based address selection
+* Cloudinary media management
+
+🔗 https://shrisanwariya.in/
+
+### ♻️ ReWear — Sustainable Clothing Marketplace
+
+* MERN marketplace platform
+* Gemini-powered semantic search
+* Automated AI-generated product descriptions
+* Built within a 3-member development team
+
+---
+
+## 🏆 Achievements
+
+* ⭐ CodeChef 4★ Programmer (1816)
+* 💯 Solved 1000+ DSA Problems
+* 🏅 EY Techathon 6.0 Team Lead (Top 2.5%)
+* 🎯 Cleared Stage 1 — AlgoUniversity Tech Fellowship 2024
+* 📈 Ranked 42/1895 on GeeksforGeeks Institute Leaderboard
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-
-<a href="https://leetcode.com/soham_mewada">LeetCode</a> • <a href="https://www.codechef.com/users/soham_mewada">CodeChef</a> • <a href="https://auth.geeksforgeeks.org/user/profile/sohammewada">GeeksforGeeks</a>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=soham1006&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham1006&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
-
-<br/>
-
-<h2 align="center">📌 Featured Projects</h2>
-
-<div align="center">
-
-
-🔹 [Production Hotel & Restaurant Platform](https://shrisanwariya.in/)
-
-🔹 [API Gateway with Docker & Nginx](https://servicegate.netlify.app/)
-
-🔹 [ReWear Sustainable Marketplace](https://rewear-fashion.netlify.app/)
-
-</div>
-
-<br/>
-
-<h2 align="center">👨‍💻 Portfolio & Resume</h2>
 
 <p align="center">
-
-🌐 <a href="https://portfolio-soham-mewada.netlify.app/">Portfolio</a> <br/><br/>
-
-📄 <a href="https://drive.google.com/file/d/1qm-Uu3MAR7fBTGboM5LD9lWaflPFw-La/view?usp=sharing">Resume</a>
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=soham1006&theme=tokyonight&hide_border=true"/>
 </p>
+
+---
+
+## 👨‍💻 Portfolio & Resume
+
+🌐 Portfolio: https://portfolio-soham-mewada.netlify.app/
+
+📄 Resume: https://drive.google.com/file/d/1qm-Uu3MAR7fBTGboM5LD9lWaflPFw-La/view
+
+---
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=soham1006&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
 
