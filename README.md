@@ -155,7 +155,7 @@ Tech Stack: MERN + AI
 
 🌐 Portfolio: https://portfolio-soham-mewada.netlify.app/
 
-📄 Resume: https://drive.google.com/file/d/1irDdaqrAADAm16eRt-mFJKCvdFjP1nJ2/view?usp=sharing
+📄 Resume: https://drive.google.com/file/d/1D1lMedbpz2S-y6Remgqnw0CdRTTsw6h9/view?usp=sharing
 
 ---
 
