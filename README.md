@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Soham Mewada</h1>
+<h1 align="center">Hi , I'm Soham Mewada</h1>
 
 <h3 align="center">
 Full-Stack Developer • Competitive Programmer • AI Integration Enthusiast
@@ -134,7 +134,7 @@ Workspace-specific customer support portals with multi-organization data isolati
 * 💯 Solved 1000+ DSA Problems
 * 🏅 EY Techathon 6.0 Team Lead (Top 2.5%)
 * 🎯 Cleared Stage 1 — AlgoUniversity Tech Fellowship 2024
-* 📈 Ranked 42/1895 on GeeksforGeeks Institute Leaderboard
+* 📈 Ranked 42/1900+ on GeeksforGeeks Institute Leaderboard
 
 ---
 
