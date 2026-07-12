@@ -103,12 +103,12 @@ Tech Stack: MERN + AI
 
 ## 🚀 Featured Projects
 
-### 🤖 ResolveAI — AI Ticket Assistant
-
-* AI-powered ticket management platform
-* Gemini-powered ticket classification and analysis
-* Event-driven workflows using Inngest
-* Intelligent routing and automated notifications
+🤖 SupportIQ — AI Customer Support Platform
+AI-powered customer support platform with RAG-based question answering
+Gemini AI and ChromaDB for contextual responses from organization knowledge bases
+Automated ticket escalation and intelligent agent assignment
+Secure JWT authentication and role-based access control for Admins, Agents, and Customers
+Workspace-specific customer support portals with multi-organization data isolation
 
 ### 🏨 Production Hotel & Restaurant Platform
 
