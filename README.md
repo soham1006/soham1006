@@ -102,13 +102,15 @@ Tech Stack: MERN + AI
 ---
 
 ## 🚀 Featured Projects
+### 🤖 SupportIQ — AI Customer Support Platform
 
-🤖 SupportIQ — AI Customer Support Platform
-AI-powered customer support platform with RAG-based question answering
-Gemini AI and ChromaDB for contextual responses from organization knowledge bases
-Automated ticket escalation and intelligent agent assignment
-Secure JWT authentication and role-based access control for Admins, Agents, and Customers
-Workspace-specific customer support portals with multi-organization data isolation
+* AI-powered customer support platform with RAG-based question answering
+* Gemini AI and ChromaDB for context-aware responses from organization knowledge bases
+* Automated ticket escalation and skill-based agent assignment
+* Role-based dashboards for Admins, Agents, and Customers
+* Workspace-specific customer support portals with secure JWT authentication
+
+ 🔗 https://support-iq-steel.vercel.app/
 
 ### 🏨 Production Hotel & Restaurant Platform
 
@@ -117,7 +119,7 @@ Workspace-specific customer support portals with multi-organization data isolati
 * Leaflet.js integration for location-based address selection
 * Cloudinary media management
 
-🔗 https://shrisanwariya.in/
+ 🔗 https://shrisanwariya.in/
 
 ### ♻️ ReWear — Sustainable Clothing Marketplace
 
@@ -126,6 +128,7 @@ Workspace-specific customer support portals with multi-organization data isolati
 * Automated AI-generated product descriptions
 * Built within a 3-member development team
 
+🔗 https://rewear-fashion.netlify.app/
 ---
 
 ## 🏆 Achievements
@@ -134,7 +137,7 @@ Workspace-specific customer support portals with multi-organization data isolati
 * 💯 Solved 1000+ DSA Problems
 * 🏅 EY Techathon 6.0 Team Lead (Top 2.5%)
 * 🎯 Cleared Stage 1 — AlgoUniversity Tech Fellowship 2024
-* 📈 Ranked 42/1900+ on GeeksforGeeks Institute Leaderboard
+* 📈 Ranked 35/1900+ on GeeksforGeeks Institute Leaderboard
 
 ---
 
