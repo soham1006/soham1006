@@ -59,7 +59,7 @@ Tech Stack: MERN + AI
   </a>
   &nbsp;&nbsp;&nbsp;
 
-  <a href="https://leetcode.com/u/soham_mewada/">
+  <a href="https://leetcode.com/u/Soham8417/">
     <img src="https://assets.leetcode.com/static_assets/public/icons/favicon-32x32.png" height="40" />
   </a>
   &nbsp;&nbsp;&nbsp;
@@ -156,7 +156,7 @@ Tech Stack: MERN + AI
 
 🌐 Portfolio: https://portfolio-soham-mewada.netlify.app/
 
-📄 Resume: https://drive.google.com/file/d/1irDdaqrAADAm16eRt-mFJKCvdFjP1nJ2/view?usp=sharing
+📄 Resume: https://drive.google.com/file/d/146nuB57MhYFg0dJBet2nMTE_cJZzDICE/view?usp=sharing
 
 ---
 
