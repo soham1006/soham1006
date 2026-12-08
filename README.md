@@ -33,7 +33,7 @@ Building scalable web applications, solving algorithmic problems, and integratin
 ```yaml
 Institute: IIIT Bhopal
 CodeChef Rating: 1816 (4★)
-LeetCode Rating: 1696
+LeetCode Rating: 1879 (knight Batch)
 DSA Problems Solved: 1000+
 Experience: Web Development Intern @ NullClass
 Tech Stack: MERN + AI
@@ -133,11 +133,11 @@ Tech Stack: MERN + AI
 
 ## 🏆 Achievements
 
-* ⭐ CodeChef 4★ Programmer (1816)
+* ⭐ CodeChef 4★ Programmer (Rating 1816)
+* Achieved Knight Batch on LeetCode (Rating 1879)
 * 💯 Solved 1000+ DSA Problems
 * 🏅 EY Techathon 6.0 Team Lead (Top 2.5%)
-* 🎯 Cleared Stage 1 — AlgoUniversity Tech Fellowship 2024
-* 📈 Ranked 35/1900+ on GeeksforGeeks Institute Leaderboard
+* 📈 Ranked 18/1900+ on GeeksforGeeks Institute Leaderboard
 
 ---
 
